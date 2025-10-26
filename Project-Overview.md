@@ -1,4 +1,3 @@
-# Project Overview
 
 ## Prototype of Monitoring System with Alarm function based on Sound Detection 
 
