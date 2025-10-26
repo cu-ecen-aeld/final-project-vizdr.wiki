@@ -1,7 +1,13 @@
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for LED matrix. The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications.  
+The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for LED matrix. The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
+
+<p align="center">
+  <img src="BlockDiagramm.png" width="700">
+</p>
+
+The diagram above shows how the modules communicate.
 
 
 # Target Build System
@@ -15,7 +21,7 @@ Raspberry Pi Zero 2 WH
 **Support**: Raspberry Pi is supported via the Yocto layer, which includes:
 
 - Device tree overlays
-- SPI and I2C interfaces
+- SPI  interface
 - MCP2515 CAN controller integration
 - GPIO subsystem
 
@@ -47,8 +53,8 @@ Raspberry Pi Zero 2 WH
 ## New Content
 
 - **MCP2515 CAN Controller Integration** over SPI with SocketCAN
-- **Sound Detection Sensor integration via GPIO **
-- **RGB LED Hat integration via GPIB
+- **Sound Detection Sensor integration via GPIO**
+- **RGB LED Hat integration via GPIB**
 - **Custom Yocto Layer**: `meta-aesd-project` for layering, recipes, systemd units, and config fragments
 
 ---
