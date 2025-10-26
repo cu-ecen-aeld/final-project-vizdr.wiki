@@ -5,7 +5,7 @@ TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
 <p align="center">
-  <img src="/BlockDiagramm.png" width="500">
+  <img src="BlockDiagramm.png" width="500">
 </p>
 
 The diagram above shows how the modules communicate.
