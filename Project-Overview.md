@@ -79,12 +79,10 @@ Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-projec
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
+We request X additional repositories for application Y and Z. [TBD]
 
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
-## Team project members:
+## Team project member:
 
 Vladimir Ilia Zdravkov vladzdravkov@gmail.com
 LinkedIn: https://www.linkedin.com/in/vladimir-zdravkov-51620914/
