@@ -81,11 +81,15 @@ ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z. [TBD]
 
+---
 
-## Team project member:
+# Team project member:
 
 Vladimir Ilia Zdravkov vladzdravkov@gmail.com
+
 LinkedIn: https://www.linkedin.com/in/vladimir-zdravkov-51620914/
+
+---
 
 # Schedule Page
 [Project Schedule](https://github.com/users/vizdr/projects/1/views/1)
