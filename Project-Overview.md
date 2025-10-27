@@ -8,10 +8,10 @@ The robustness of CAN bus to distortions brings advantage for monitoring/alarm s
 The diagram above shows how the modules communicate.
 
 
-# Target Build System
+## Target Build System
 Yocto.
 
-# Hardware Platform
+## Hardware Platform
 **Platform**: 
 Raspberry Pi 4B
 Raspberry Pi Zero 2 WH
