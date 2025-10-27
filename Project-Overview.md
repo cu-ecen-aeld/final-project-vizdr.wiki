@@ -4,7 +4,7 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for LED matrix. The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
 
 <p align="center">
-  <img src="BlockDiagramm.png" width="700">
+  <img src="BlockDiagramm.png" width="750">
 </p>
 
 The diagram above shows how the modules communicate.
@@ -30,8 +30,8 @@ Raspberry Pi Zero 2 WH
 **Hardware Requirements**:
 - 1 × Raspberry Pi 4
 - 1 x Raspberry Pi Zero 2
-- 2 × Sound detection Sensor (GPIO)
-- 2 × MCP2515 CAN Modules (SPI)
+- 1 × Sound detection Sensor Module: Waveshare 9534 (GPIO)
+- 2 × RS485 CAN Hat: Waveshare 14882 - MCP2515 CAN Modules (SPI)
 - 1 × RGB LED Hat - Overlay für Raspberry Pi (GPIO)
 
 ---
@@ -48,13 +48,14 @@ Raspberry Pi Zero 2 WH
 
 - **Yocto Build System** (Assignment 6 – Yocto bring-up)   
 - **Concepts** (Sleep and Timers, Kernel Debug techniques)
+- **Socket Server with circular Buffer** (Assignment 7 and later)
 ---
 
 ## New Content
 
-- **MCP2515 CAN Controller Integration** over SPI with SocketCAN
+- **MCP2515 CAN Controller with  Integration** over SPI with SocketCAN for two different boards
 - **Sound Detection Sensor integration via GPIO**
-- **RGB LED Hat integration via GPIB**
+- **RGB LED Hat integration via GPIO**
 - **Custom Yocto Layer**: `meta-aesd-project` for layering, recipes, systemd units, and config fragments
 
 ---
@@ -68,13 +69,13 @@ This project uses yocto build setup covered in this AESD course.
 - Datasheet of MCP2515: https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf
 - SPI on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto
 - GPIO Kernel Driver on Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto
+- Inspired by AESD Project https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview
 
 ---
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-vizdr)
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
@@ -85,7 +86,8 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+Vladimir Ilia Zdravkov vladzdravkov@gmail.com
+LinkedIn: https://www.linkedin.com/in/vladimir-zdravkov-51620914/
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/users/vizdr/projects/1/views/1)
