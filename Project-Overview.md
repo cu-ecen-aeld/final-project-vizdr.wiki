@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for LED matrix. The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
 
@@ -73,7 +71,7 @@ This project uses yocto build setup covered in this AESD course.
 
 ---
 
-# Source Code Organization
+## Source Code Organization
 
 Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-vizdr)
 
@@ -83,7 +81,7 @@ We request X additional repositories for application Y and Z. [TBD]
 
 ---
 
-# Team project member:
+## Team project member
 
 Vladimir Ilia Zdravkov vladzdravkov@gmail.com
 
@@ -92,4 +90,5 @@ LinkedIn: https://www.linkedin.com/in/vladimir-zdravkov-51620914/
 ---
 
 # Schedule Page
-[Project Schedule](https://github.com/users/vizdr/projects/1/views/1)
+
+[Project Schedule](https://github.com/users/vizdr/projects/1)
