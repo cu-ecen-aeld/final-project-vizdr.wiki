@@ -1,17 +1,33 @@
 # Overview
-The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for LED matrix. The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
+The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B . The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
 
 <p align="center">
   <img src="BlockDiagramm.png" width="750">
 </p>
 
-The diagram above shows communication of the project components.
+The diagram above shows communication of the project components. Two RS485 CAN Hats, [Waveshare 14882](https://www.waveshare.com/wiki/RS485_CAN_HAT), are applied for CAN communication. [Sound sensor](https://www.waveshare.com/wiki/Sound_Sensor) Waveshare 9534 used as Sound detector with digital output.
+
+
+## Project Goals
+
+- Detect sounds which exceed the adjustable threschold and respond using module with LED matrix on Raspberry Pi 4B  board and sensor on Raspberry Pi zero 2 board.
+
+- Enable **communication** using the **CAN protocol** with **RS485 / MCP2515 SPI modules**.
+
+- Control of Sound Sensor and of LED module with **GPIO** on the Raspberry Pi Zero and 4B correspondingly.
+
+- Implement apllication part with **state-machine based system** triggered by remote-side sound detection.
+
+- Utilize **Yocto** to generate a lightweight Linux image with integrated kernel drivers and services.
 
 
 ## Target Build System
 Yocto was chosen as common industrial standard and because of the reduced size of the resulted build image.
 
 ## Hardware Platform
+
+All the boards were purchased from my own sources.
+
 **Platform**: 
 Raspberry Pi 4B
 Raspberry Pi Zero 2 WH
@@ -23,14 +39,24 @@ Raspberry Pi Zero 2 WH
 - MCP2515 CAN controller integration
 - GPIO subsystem
 
+**Waveshare modules**:
+
+- [Sound sensor](https://www.waveshare.com/wiki/Sound_Sensor): Waveshare 9534. Digital output handled via GPIO Pin 17 of Raspberry Pi zero 2
+
+- Waveshare 14882 [RS485 CAN Hat](https://www.waveshare.com/wiki/RS485_CAN_HAT) supported CAN bus communication similar to the implementaion of AESD [project](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview)
+
+- WS2812B [RGB Led Hat](https://www.waveshare.com/wiki/RGB_LED_HAT) will be integrated via user space driver with use of the provided by Waveschare open source [library](https://github.com/jgarff/rpi_ws281x)
+
 **Documentation**: [Yocto Raspberry Pi Support](https://github.com/agherzan/meta-raspberrypi)
+
+**Wiki**: {Waveshare](https://www.waveshare.com/wiki/Main_Page) 
 
 **Hardware Requirements**:
 - 1 × Raspberry Pi 4
 - 1 x Raspberry Pi Zero 2
 - 1 × Sound detection Sensor Module: Waveshare 9534 (GPIO)
 - 2 × RS485 CAN Hat: Waveshare 14882 - MCP2515 CAN Modules (SPI)
-- 1 × RGB LED Hat - Overlay für Raspberry Pi (GPIO)
+- 1 × RGB LED Hat: Waveshare WS2812B - Overlay für Raspberry Pi (GPIO)
 
 ---
 
@@ -40,6 +66,7 @@ Raspberry Pi Zero 2 WH
 - [SocketCAN](https://www.kernel.org/doc/Documentation/networking/can.txt) – CAN protocol stack in Linux  
 - [can-utils](https://github.com/linux-can/can-utils) – CAN test/debug tools 
 - The library for the user space driver [WS2812B](https://github.com/jgarff/rpi_ws281x) for [RGB LED Hat](https://www.waveshare.com/wiki/RGB_LED_HAT) 
+- [AESD final project](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview)
 
 ---
 
@@ -74,9 +101,9 @@ This project uses yocto build setup covered in this AESD course.
 
 ## Source Code Organization
 
-Yocto Repository for the receiver and indicator board, **Raspberry Pi 4B**, [hosted at](https://github.com/cu-ecen-aeld/final-project-vizdr)
+Yocto Repository for the receiver and indicator board, **Raspberry Pi 4B**, can be found [here](https://github.com/cu-ecen-aeld/final-project-vizdr)
 
-octo Repository for the sender board, **Raspberry Pi Zero 2 WH**, will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)
+Yocto Repository for the sender board, **Raspberry Pi Zero 2 WH**, will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)
 
 The additional repositoriy for **application code** can be found [here](https://github.com/vizdr/final-project-assignment-app-vizdr)
 
