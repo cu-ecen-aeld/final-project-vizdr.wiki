@@ -35,21 +35,22 @@ Raspberry Pi Zero 2 WH
 **Support**: Raspberry Pi is supported via the Yocto layer, which includes:
 
 - Device tree overlays
-- SPI  interface
+- SPI  interface for CAN
 - MCP2515 CAN controller integration
-- GPIO subsystem
+- GPIO subsystem for RGB Led Hat and Sound Sensor
+- User space driver for RGB Led Hat
 
-**Waveshare modules**:
+**Waveshare modules support**:
 
 - [Sound sensor](https://www.waveshare.com/wiki/Sound_Sensor): Waveshare 9534. Digital output handled via GPIO Pin 17 of Raspberry Pi zero 2
 
-- Waveshare 14882 [RS485 CAN Hat](https://www.waveshare.com/wiki/RS485_CAN_HAT) supported CAN bus communication similar to the implementaion of AESD [project](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview)
+- Waveshare 14882 [RS485 CAN Hat](https://www.waveshare.com/wiki/RS485_CAN_HAT) supported CAN bus communication similarly to the implementaion of AESD [project](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview)
 
 - WS2812B [RGB Led Hat](https://www.waveshare.com/wiki/RGB_LED_HAT) will be integrated via user space driver with use of the provided by Waveschare open source [library](https://github.com/jgarff/rpi_ws281x)
 
 **Documentation**: [Yocto Raspberry Pi Support](https://github.com/agherzan/meta-raspberrypi)
 
-**Wiki**: {Waveshare](https://www.waveshare.com/wiki/Main_Page) 
+**Wiki**: [Waveshare](https://www.waveshare.com/wiki/Main_Page) 
 
 **Hardware Requirements**:
 - 1 × Raspberry Pi 4
