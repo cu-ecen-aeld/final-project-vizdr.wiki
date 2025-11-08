@@ -5,11 +5,11 @@ The robustness of CAN bus to distortions brings advantage for monitoring/alarm s
   <img src="BlockDiagramm.png" width="750">
 </p>
 
-The diagram above shows how the modules communicate.
+The diagram above shows communication of the project components.
 
 
 ## Target Build System
-Yocto.
+Yocto was chosen as common industrial standard and because of the reduced size of the resulted build image.
 
 ## Hardware Platform
 **Platform**: 
@@ -38,7 +38,8 @@ Raspberry Pi Zero 2 WH
 
 - [Yocto Project](https://www.yoctoproject.org) – Custom embedded Linux build system 
 - [SocketCAN](https://www.kernel.org/doc/Documentation/networking/can.txt) – CAN protocol stack in Linux  
-- [can-utils](https://github.com/linux-can/can-utils) – CAN test/debug tools  
+- [can-utils](https://github.com/linux-can/can-utils) – CAN test/debug tools 
+- The library for the user space driver [WS2812B](https://github.com/jgarff/rpi_ws281x) for [RGB LED Hat](https://www.waveshare.com/wiki/RGB_LED_HAT) 
 
 ---
 
@@ -73,17 +74,18 @@ This project uses yocto build setup covered in this AESD course.
 
 ## Source Code Organization
 
-Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-vizdr)
+Yocto Repository for the receiver and indicator board, Raspberry Pi 4B, hosted at (https://github.com/cu-ecen-aeld/final-project-vizdr)
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)]
 
-We request X additional repositories for application Y and Z. [TBD]
+The additional repositoriy for application code can be found [here](https://github.com/vizdr/final-project-assignment-app-vizdr)
 
 ---
+## Project member
 
-## Team project member
+Vladimir Ilia Zdravkov 
 
-Vladimir Ilia Zdravkov vladzdravkov@gmail.com
+vladzdravkov@gmail.com
 
 LinkedIn: https://www.linkedin.com/in/vladimir-zdravkov-51620914/
 
