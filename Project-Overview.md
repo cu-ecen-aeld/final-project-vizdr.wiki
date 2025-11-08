@@ -1,5 +1,5 @@
 # Overview
-The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B . The project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
+The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for d sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization. The resulted project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
 
 <p align="center">
   <img src="BlockDiagramm.png" width="750">
@@ -83,7 +83,7 @@ Raspberry Pi Zero 2 WH
 - **MCP2515 CAN Controller with  Integration** over SPI with SocketCAN for two different boards
 - **Sound Detection Sensor integration via GPIO**
 - user space driver in the custom Yocto Layer for **RGB LED Hat integration via GPIO**
-- **Custom Yocto Layer**: `meta-aesd-project` for layering, recipes, systemd units, and config fragments
+- **Custom Yocto Layerd**: ledhat, sound sensor and RS485 CAN for layering, recipes, systemd units, and config fragments
 
 ---
 
