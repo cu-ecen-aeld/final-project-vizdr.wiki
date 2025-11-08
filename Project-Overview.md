@@ -74,16 +74,16 @@ This project uses yocto build setup covered in this AESD course.
 
 ## Source Code Organization
 
-Yocto Repository for the receiver and indicator board, Raspberry Pi 4B, hosted at (https://github.com/cu-ecen-aeld/final-project-vizdr)
+Yocto Repository for the receiver and indicator board, #Raspberry Pi 4B#, [hosted at] (https://github.com/cu-ecen-aeld/final-project-vizdr)
 
-ApplicationX code will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)]
+octo Repository for the sender board, #Raspberry Pi Zero 2 WH#, will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)
 
 The additional repositoriy for application code can be found [here](https://github.com/vizdr/final-project-assignment-app-vizdr)
 
 ---
 ## Project member
 
-Vladimir Ilia Zdravkov 
+Vladimir Ilia Zdravkov  
 
 vladzdravkov@gmail.com
 
