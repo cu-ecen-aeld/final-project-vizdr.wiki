@@ -54,7 +54,7 @@ Raspberry Pi Zero 2 WH
 
 - **MCP2515 CAN Controller with  Integration** over SPI with SocketCAN for two different boards
 - **Sound Detection Sensor integration via GPIO**
-- **RGB LED Hat integration via GPIO**
+- user space driver in the custom Yocto Layer for **RGB LED Hat integration via GPIO**
 - **Custom Yocto Layer**: `meta-aesd-project` for layering, recipes, systemd units, and config fragments
 
 ---
@@ -74,11 +74,11 @@ This project uses yocto build setup covered in this AESD course.
 
 ## Source Code Organization
 
-Yocto Repository for the receiver and indicator board, #Raspberry Pi 4B#, [hosted at] (https://github.com/cu-ecen-aeld/final-project-vizdr)
+Yocto Repository for the receiver and indicator board, **Raspberry Pi 4B**, [hosted at](https://github.com/cu-ecen-aeld/final-project-vizdr)
 
-octo Repository for the sender board, #Raspberry Pi Zero 2 WH#, will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)
+octo Repository for the sender board, **Raspberry Pi Zero 2 WH**, will be hosted [here](https://github.com/vizdr/final-project-assignment-vladzdravkov)
 
-The additional repositoriy for application code can be found [here](https://github.com/vizdr/final-project-assignment-app-vizdr)
+The additional repositoriy for **application code** can be found [here](https://github.com/vizdr/final-project-assignment-app-vizdr)
 
 ---
 ## Project member
