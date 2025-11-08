@@ -80,7 +80,7 @@ Raspberry Pi Zero 2 WH
 
 ## New Content
 
-- **MCP2515 CAN Controller with  Integration** over SPI with SocketCAN for two different boards
+- **MCP2515 CAN Controller with  Integration** over SPI with SocketCAN for two different Raspberry Pi boards
 - **Sound Detection Sensor integration via GPIO**
 - user space driver in the custom Yocto Layer for **RGB LED Hat integration via GPIO**
 - **Custom Yocto Layerd**: ledhat, sound sensor and RS485 CAN for layering, recipes, systemd units, and config fragments
@@ -89,14 +89,14 @@ Raspberry Pi Zero 2 WH
 
 ## Shared Material
 
-This project uses yocto build setup covered in this AESD course.
+This project uses yocto build setup covered in this AELD course.
 
 - Running yocto on Raspberry Pi Yocto: https://docs.yoctoproject.org/
 - Enabling CAN on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-CAN-on-Raspberry-Pi-Yocto
 - Datasheet of MCP2515: https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf
 - SPI on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto
 - GPIO Kernel Driver on Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto
-- Inspired by AESD Project https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview
+- Parts of AELD Project https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview
 
 ---
 
