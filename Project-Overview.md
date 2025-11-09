@@ -1,5 +1,10 @@
 # Overview
+
+**Title**
+
 **Monitoring System with Alarm function based on Sound Detection**
+
+
 The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for d sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization. The resulted project output may be applied to estimate experimentally the mentioned benefits for low-cost commercial security applications. 
 
 <p align="center">
