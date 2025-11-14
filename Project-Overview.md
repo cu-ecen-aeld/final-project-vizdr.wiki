@@ -80,9 +80,9 @@ Raspberry Pi Zero 2 WH
 ## Previously Discussed Content
 
 - **Yocto Build System** (Assignment 6 – Yocto bring-up)   
-- **Concepts** (Sleep and Timers, IPC with Socket API, Kernel Debug techniques)
+- **Concepts** (Sleep and Timers, IPC with Socket API, File I/O, Threading, Debug techniques, user space drivers)
 - **Socket Server with circular Buffer** (Assignment 7 and later)
--- **BusyBox init**
+- **BusyBox init**
 ---
 
 ## New Content
@@ -107,7 +107,7 @@ This project uses yocto build setup covered in this AELD course.
   **Waveshare:**
 
 - User manual for RS485 CAN HAT from Waveshare WiKi:  https://files.waveshare.com/upload/2/29/RS485-CAN-HAT-user-manuakl-en.pdf
-- Wiki page with reference to the used in the project library for RGN LED Hat: https://www.waveshare.com/wiki/RGB_LED_HAT
+- Wiki page with reference to the used in the project library for RGB LED Hat: https://www.waveshare.com/wiki/RGB_LED_HAT
 - Wiki page for Sound Sensor: https://www.waveshare.com/wiki/Sound_Sensor
 ---
 
