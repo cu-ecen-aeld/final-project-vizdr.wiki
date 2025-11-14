@@ -5,7 +5,7 @@
 **Monitoring System with Alarm function based .on Sound Detection**
 
 
-The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for d sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization, but is simplified. The application on the sender side increments counter as soon as the chosen sound threshold is exceeded and writes the value in file. Timer resets the counter every X + delta second to zero. The second application with CAN Socket reads the counter and sends the readout over CAN bus every X second. The third application (receiver side) uses CAN Socket. It listens CAN bus and parses the incoming CAN message to the value, which should be written to the second file (receiver side). The fourth application reads the second file on the receiver side every X + delta2 sec. and controls the color of RGB LED HAT. If the received value is the same, then occurs pulse. If the value exceeds the critical threshold, then alarm function initiates specific color and blinking. In other cases the color will change accordingly to the value. The resulted project output may be applied to estimate experimentally the above mentioned benefits for low-cost commercial security applications. 
+The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for d sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization, but is simplified. The application on the sender side increments counter as soon as the chosen sound threshold is exceeded and writes the value in file. Timer resets the counter every X + delta second to zero. The second application with CAN Socket reads the counter and sends the readout over CAN bus every X second. The third application (receiver side) uses CAN Socket. It listens CAN bus and parses the incoming CAN message to the value, which should be written to the second file (receiver side). The fourth application reads the second file on the receiver side every X + delta2 sec. and controls the color of RGB LED HAT. If the received value is the same, then occurs the pulse. If the value exceeds the critical threshold, then alarm function initiates specific color and blinking. In other cases the color will change accordingly to the value. The resulted project output may be applied to estimate experimentally the above mentioned benefits for low-cost commercial security applications. 
 
 <p align="center">
   <img src="BlockDiagramm.png" width="750">
@@ -80,16 +80,17 @@ Raspberry Pi Zero 2 WH
 ## Previously Discussed Content
 
 - **Yocto Build System** (Assignment 6 – Yocto bring-up)   
-- **Concepts** (Sleep and Timers, Kernel Debug techniques)
+- **Concepts** (Sleep and Timers, IPC with Socket API, Kernel Debug techniques)
 - **Socket Server with circular Buffer** (Assignment 7 and later)
+-- **BusyBox init**
 ---
 
 ## New Content
 
-- **MCP2515 CAN Controller with  Integration** over SPI with SocketCAN for two different Raspberry Pi boards
+- **MCP2515 CAN Controller over SPI** with  Integration  to CAN-Socket for two different Raspberry Pi boards
 - **Sound Detection Sensor integration via GPIO**
-- user space driver in the custom Yocto Layer for **RGB LED Hat integration via GPIO**
-- **Custom Yocto Layerd**: ledhat, sound sensor and RS485 CAN for layering, recipes, systemd units, and config fragments
+- **User space driver** integrated in the custom Yocto Layer for **RGB LED Hat, integration via GPIO**
+- **Custom Yocto Layers**: ledhat, sound sensor and RS485 CAN for layering, recipes, structured build script for yocto
 
 ---
 
@@ -99,11 +100,15 @@ This project uses yocto build setup covered in this AELD course.
 
 - Running yocto on Raspberry Pi Yocto: https://docs.yoctoproject.org/
 - Enabling CAN on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-CAN-on-Raspberry-Pi-Yocto
-- Datasheet of MCP2515: https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf
+- Datasheet of MCP2515: https://files.waveshare.com/upload/8/83/MCP2515.pdf
 - SPI on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto
 - GPIO Kernel Driver on Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto
-- Parts of AELD Project https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Project-Overview
 
+  **Waveshare:**
+
+- User manual for RS485 CAN HAT from Waveshare WiKi:  https://files.waveshare.com/upload/2/29/RS485-CAN-HAT-user-manuakl-en.pdf
+- Wiki page with reference to the used in the project library for RGN LED Hat: https://www.waveshare.com/wiki/RGB_LED_HAT
+- Wiki page for Sound Sensor: https://www.waveshare.com/wiki/Sound_Sensor
 ---
 
 ## Source Code Organization
