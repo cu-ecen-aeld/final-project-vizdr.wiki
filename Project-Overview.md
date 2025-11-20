@@ -5,7 +5,9 @@
 **Monitoring System with Alarm function based .on Sound Detection**
 
 
-The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for d sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization, but is simplified. The application on the sender side increments counter as soon as the chosen sound threshold is exceeded and writes the value in file. Timer resets the counter every X + delta second to zero. The second application with CAN Socket reads the counter and sends the readout over CAN bus every X second. The third application (receiver side) uses CAN Socket. It listens CAN bus and parses the incoming CAN message to the value, which should be written to the second file (receiver side). The fourth application reads the second file on the receiver side every X + delta2 sec. and controls the color of RGB LED HAT. If the received value is the same, then occurs the pulse. If the value exceeds the critical threshold, then alarm function initiates specific color and blinking. In other cases the color will change accordingly to the value. The resulted project output may be applied to estimate experimentally the above mentioned benefits for low-cost commercial security applications. 
+The robustness of CAN bus to distortions brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization, but is significantly simplified. The application on the sender side increments counter as soon as the chosen sound threshold is exceeded and writes the value in file. Timer resets the counter every X + delta second to zero. The second application with CAN Socket reads the counter and sends the readout over CAN bus every X second. The third application (receiver side) uses CAN Socket. It listens CAN bus and parses the incoming CAN message to the value, which should be written to the second file (receiver side). The fourth application reads the second file on the receiver side every X + delta2 sec. and controls the color of RGB LED HAT. If the received value is the same, then occurs the pulse (heartbeat). If the value exceeds the critical threshold, then alarm function initiates specific color and blinking. In other cases the color will change accordingly to the value.
+
+ The resulted project output may be applied to estimate experimentally the above mentioned benefits for low-cost commercial security applications. 
 
 <p align="center">
   <img src="BlockDiagramm.png" width="750">
@@ -16,13 +18,13 @@ The diagram above shows communication of the project components. Two RS485 CAN H
 
 ## Project Goals
 
-- Detect sounds which exceed the adjustable threshold and respond using module with LED matrix on Raspberry Pi 4B  board and sensor on Raspberry Pi zero 2 board.
+- Detect sound which exceed the adjustable threshold and monitor the count of the overheads using: **RGB LED matrix with controller** on **Raspberry Pi 4B**  board and **sound detection sensor** on **Raspberry Pi zero 2 WH** board.
 
-- Enable **communication** using the **CAN protocol** with **RS485 / MCP2515 SPI modules**.
+- Enable **communication** using the **CAN protocol** using **CAN Socket** API for **RS485 CAN Hat** modeles based on MCP2515.
 
-- Control of Sound Sensor and of LED module with **GPIO** on the Raspberry Pi Zero and 4B correspondingly.
+- Control of **Sound Sensor** and of **RGB LED Hat** module with **GPIO** on the Raspberry Pi Zero and 4B correspondingly.
 
-- Implement apllication part with **state-machine based system** triggered by remote-side sound detection.
+- Implement apllication part with **ledhat controller** triggered by remote-side sound detection.
 
 - Utilize **Yocto** to generate a lightweight Linux image with integrated kernel drivers and services.
 
@@ -43,8 +45,8 @@ Raspberry Pi Zero 2 WH
 - Device tree overlays
 - SPI  interface for CAN
 - MCP2515 CAN controller integration
-- GPIO subsystem for RGB Led Hat and Sound Sensor
-- User space driver for RGB Led Hat
+- GPIO subsystem for **RGB Led Hat** and **Sound Sensor**
+- User space library for Led-matrix controller of **RGB Led Hat**
 
 **Waveshare modules support**:
 
@@ -80,17 +82,17 @@ Raspberry Pi Zero 2 WH
 ## Previously Discussed Content
 
 - **Yocto Build System** (Assignment 6 – Yocto bring-up)   
-- **Concepts** (Sleep and Timers, IPC with Socket API, File I/O, Threading, Debug techniques, user space drivers)
+- **Concepts** (Sleep and Timers, IPC with Socket API, File I/O, Threading, Debug techniques, user space drivers etc.)
 - **Socket Server with circular Buffer** (Assignment 7 and later)
-- **BusyBox init**
+- **BusyBox init script**
 ---
 
 ## New Content
 
-- **MCP2515 CAN Controller over SPI** with  Integration  to CAN-Socket for two different Raspberry Pi boards
+- Integration of **MCP2515 CAN Controller over SPI** of **RS485 CAN Hat** to CAN-Socket for two different Raspberry Pi boards
 - **Sound Detection Sensor integration via GPIO**
-- **User space driver** integrated in the custom Yocto Layer for **RGB LED Hat, integration via GPIO**
-- **Custom Yocto Layers**: ledhat, sound sensor and RS485 CAN for layering, recipes, structured build script for yocto
+- **User space driver** implementation in the custom Yocto Layer for **RGB LED Hat** using the provided by manufacurer library, using DMA, PWM via GPIO**
+- **Custom Yocto Layers**: ledhat, sound sensor, can-init with can-server over CAN Socket for both boards, recipes, restructured build script for yocto
 
 ---
 
