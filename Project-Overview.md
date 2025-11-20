@@ -2,7 +2,7 @@
 
 **Title**
 
-**Monitoring System with Alarm function based .on Sound Detection**
+**Monitoring System with Alarm function based on Sound Detection and CAN communication**
 
 
 The robustness of CAN bus to distortions (can bus length limit can be up to 1000m) brings advantage for monitoring/alarm systems with remote sensors. The compactness of Raspberry Pi Zero boards and possibility to make relatively complex pre-handling of signal from sensors adds one more advantage. The presented project explores usage of basic Monitoring System with Alarm function via control of the color for RGB LED Hat, WS2812B. The logic of handling for sound detection uses functionality, which is similar to "Socket server with circular buffer" which was covered in this specialization, but is significantly simplified. The application on the sender side increments counter as soon as the chosen sound threshold is exceeded and writes the value in file. Timer resets the counter every X + delta second to zero. The second application with CAN Socket reads the counter and sends the readout over CAN bus every X second. The third application (receiver side) uses CAN Socket. It listens CAN bus and parses the incoming CAN message to the value, which should be written to the second file (receiver side). The fourth application reads the second file on the receiver side every X + delta2 sec. and controls the color of RGB LED HAT. If the received value is the same, then occurs the pulse (heartbeat). If the value exceeds the critical threshold, then alarm function initiates specific color and blinking. In other cases the color will change accordingly to the value.
