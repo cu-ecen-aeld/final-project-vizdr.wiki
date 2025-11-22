@@ -1,25 +1,31 @@
 # Overview
 
-This page provide's an overview of <Vladimir's> contribution to the AESD Final Project <Monitoring System with Alarm function based on Sound Detection and CAN communication>
+This page provide's an overview of Vladimir Zdravkov's contribution to the AESD Final Project: 
+
+### **Monitoring System with Alarm function based on Sound Detection and CAN communication**
 
 # Video Outline
-See <TODO: insert link to video>
+See https://www.youtube.com/watch?v=kjk83PRGsaA
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Setup of sound detections on the receiver board, **Raspberry Pi Zero 2 WH** with Sound sensor
+* Connect via CAN bus to the sender board, **Raspberry Pi 4B** using CAN Socket servers on the both boards
+* Show change of color for RGB LED Hat on the receiver side correspondingly to the number of sound detections on the sender board.
+* Alarm function ( blinking with red color as soon as the number of sound detection overcomes the threshold), heartbeat (pulse), regular reset
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Integration of user space driver for the RGB LED Hat to Yocto build for **Raspberry Pi Zero 2 WH**
+* Setup and integration of CAN protocol, Implementation of C application with CAN socket server on both sender and receiver board in Yocto layers
+* Setup and Integration of GPIO for the Sound sensor into Yocto layer 
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* The build with Yocto is quite time-consuming initially, but has benefits due to the possibility of iterative builds
+* The functionality of sound detection works pretty well with the selected HW and is widely adjastable on both HW sánd SW side and has perspective to be used in comercial alsrm systems, based on sound detection.
+* Low-cost and small size SoC board **Raspberry Pi Zero 2 WH** has enough performance to support at least basic digital signal processing and communication.
+
+**The presented system can serve as first prototype for investigation of HW applicability for alsrm systems.**
+**The implemented logic is quite simple and expected to be further developed in forthcoming projects.** 
 
 
