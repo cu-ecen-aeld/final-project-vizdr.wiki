@@ -8,8 +8,8 @@ This page provide's an overview of Vladimir Zdravkov's contribution to the AESD 
 See https://www.youtube.com/watch?v=kjk83PRGsaA
 
 The video demonstrates:
-* Setup of sound detections on the receiver board, **Raspberry Pi Zero 2 WH** with Sound sensor
-* Connect via CAN bus to the sender board, **Raspberry Pi 4B** using CAN Socket servers on the both boards
+* Setup of sound detection on the sender board, **Raspberry Pi Zero 2 WH** with Sound sensor with Mute On/Off on TV
+* Transmition of the count of sound detection via CAN bus to the receiver board, **Raspberry Pi 4B** using CAN Socket servers on the both boards
 * Show change of color for RGB LED Hat on the receiver side correspondingly to the number of sound detections on the sender board.
 * Alarm function ( blinking with red color as soon as the number of sound detection overcomes the threshold), heartbeat (pulse), regular reset
 
