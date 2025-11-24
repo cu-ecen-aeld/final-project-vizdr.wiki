@@ -8,7 +8,7 @@ This page provide's an overview of Vladimir Zdravkov's contribution to the AESD 
 See https://www.youtube.com/watch?v=kjk83PRGsaA
 
 The video demonstrates:
-* Setup of sound detection on the sender board, **Raspberry Pi Zero 2 WH** with Sound sensor includes Mute On/Off on TV and launch of the **sound_detection** app - simply  run the app: /usr/bin/sound_detection. The video demonstrates console output with the value of counter for the running app. The same procedure for setup on the receiver board, where **ledhat** should be launched. Applications for CAN Socket server are launched from startup automatically using SystemV init scripts. 
+* Setup of sound detection on the sender board, **Raspberry Pi Zero 2 WH** with Sound sensor includes Mute On/Off on TV and launch of the **sound_detection** app - simply  run the app: /usr/bin/sound_detection. The video demonstrates console output with the value of counter for the running app. The same procedure has been applied for setup on the receiver board, where **ledhat** should be launched. Applications for CAN Socket server are launched from startup automatically using SystemV init scripts. 
 * Transmition of the count of sound detection via CAN bus to the receiver board, **Raspberry Pi 4B** using CAN Socket servers on the both boards
 * Show change of color for RGB LED Hat on the receiver side correspondingly to the number of sound detections on the sender board.
 * Alarm function ( blinking with red color as soon as the number of sound detection overcomes the threshold), heartbeat (pulse), regular reset
